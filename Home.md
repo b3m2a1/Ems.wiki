@@ -1,0 +1,1 @@
+This is the Ems site builder. It provides a way to go directly from Mathematica notebooks to HTML or Markdown websites. The designed is based off of [pelican](http://docs.getpelican.com/en/stable/).
