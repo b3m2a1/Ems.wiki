@@ -64,10 +64,12 @@ And then just for interest's sake we can click through to a few of the other pag
 
 ![basicusage-8674220857044658294](./img/basicusage-8674220857044658294.png)
 
-![basicusage-8551266339462267588](./img/basicusage-8551266339462267588.png)
+![basicusage-3631525462006606257](./img/basicusage-3631525462006606257.png)
 
 We can see the code got divided somewhat differently depending on what style cell it originally came from. This is an unavoidable result in the Markdown to XML generation process. We can add syntax coloring via the config file as well, but we'll do that another day.
 
-Finally, we can deploy this to the cloud by just pressing  ![basicusage-5490683774393971308](./img/basicusage-5490683774393971308.png) . The site will open automatically. Note in this the URL is no longer local! As of the time this was written this website was accessible to anyone (I may have remove it in the meantime)
+Finally, we can deploy this to the cloud by just pressing  ![basicusage-5490683774393971308](./img/basicusage-5490683774393971308.png) . The site will open automatically. Note in this the URL is no longer local! As of the time this was written this website was accessible to anyone (I may have removed it in the meantime)
+
+![basicusage-3357076740925816747](./img/basicusage-3357076740925816747.png)
 
 There are customizations and extensions we can apply to every part of this process, but this should be a enough for a very, very basic introduction.
